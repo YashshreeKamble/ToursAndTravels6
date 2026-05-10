@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Odyssey Extraordinary Adventures</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="nav-wrapper">
+            <a href="index.html" class="brand-logo">
+                <i class='bx bx-compass'></i>
+                <span>Odyssey</span>
+            </a>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                    <li class="nav-item"><a href="experiences.html" class="nav-link">Experiences</a></li>
+                    <li class="nav-item"><a href="reviews.html" class="nav-link">Reviews</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#" class="login-link">Log In</a>
+                <a href="#" class="btn btn-solid">Book Now</a>
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <i class='bx bx-grid-alt'></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Inner Hero -->
+    <section class="inner-hero"
+        style="background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(248, 247, 247, 0.6)), url('hero_bg.png') center/cover no-repeat; padding: 150px 20px 80px; text-align: center; color: white;">
+        <h1 style="font-size: 4rem; font-weight: 800; margin-bottom: 1rem;">Adventure Map</h1>
+        <p style="font-size: 1.2rem; opacity: 0.9;">Curated destinations for the modern explorer.</p>
+    </section>
+
+    <!-- Destinations Track (Re-styled as Grid for full page) -->
+    <section class="destinations-full" style="padding: 100px 20px; max-width: 1400px; margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 40px;">
+            <!-- Card 1 -->
+            <article class="destination-card">
+                <div class="card-image">
+                    <img src="img/santorini.jpg" alt="Santorini">
+                    <span class="card-badge">Exclusive</span>
+                    <button class="wishlist-btn"><i class='bx bx-heart'></i></button>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="location"><i class='bx bx-map-pin'></i> Santorini, Greece</span>
+                        <span class="rating"><i class='bx bxs-star'></i> 4.9</span>
+                    </div>
+                    <h3 class="card-title">Aegean Paradise Escape</h3>
+                    <p class="card-desc">Iconic sunsets, pristine white architecture, and the azure Aegean sea.</p>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price-label">Starting at</span>
+                            <span class="price-value">$3,500 <small>/couple</small></span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Explore</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="destination-card">
+                <div class="card-image">
+                    <img src="img/borabora.jpg" alt="Bora Bora">
+                    <span class="card-badge bg-accent">Bestseller</span>
+                    <button class="wishlist-btn"><i class='bx bx-heart'></i></button>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="location"><i class='bx bx-map-pin'></i> Bora Bora</span>
+                        <span class="rating"><i class='bx bxs-star'></i> 5.0</span>
+                    </div>
+                    <h3 class="card-title">Polynesian Water Villas</h3>
+                    <p class="card-desc">Overwater luxury villas and vibrant coral reefs for ultimate relaxation.</p>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price-label">Starting at</span>
+                            <span class="price-value">$5,200 <small>/couple</small></span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Explore</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="destination-card">
+                <div class="card-image">
+                    <img src="img/swiss.jpg" alt="Swiss Alps">
+                    <button class="wishlist-btn"><i class='bx bx-heart'></i></button>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="location"><i class='bx bx-map-pin'></i> Zermatt, Switzerland</span>
+                        <span class="rating"><i class='bx bxs-star'></i> 4.8</span>
+                    </div>
+                    <h3 class="card-title">Alpine Majesty Tour</h3>
+                    <p class="card-desc">Breathtaking alpine views, world-class skiing, and cozy chalets.</p>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price-label">Starting at</span>
+                            <span class="price-value">$4,100 <small>/couple</small></span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Explore</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="destination-card">
+                <div class="card-image">
+                    <img src="img/maldives.jpg" alt="Maldives">
+                    <span class="card-badge">Private</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="location"><i class='bx bx-map-pin'></i> Male, Maldives</span>
+                        <span class="rating"><i class='bx bxs-star'></i> 4.9</span>
+                    </div>
+                    <h3 class="card-title">Indian Ocean Sanctuary</h3>
+                    <p class="card-desc">Private island experiences with crystal clear waters and elite service.</p>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price-label">Starting at</span>
+                            <span class="price-value">$6,500 <small>/couple</small></span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Explore</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="destination-card">
+                <div class="card-image">
+                    <img src="img/paris.jpg" alt="Paris">
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="location"><i class='bx bx-map-pin'></i> Paris, France</span>
+                        <span class="rating"><i class='bx bxs-star'></i> 4.9</span>
+                    </div>
+                    <h3 class="card-title">Light of the Eiffel</h3>
+                    <p class="card-desc">Experience the timeless romance of Paris from a penthouse perspective.</p>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price-label">Starting at</span>
+                            <span class="price-value">$2,900 <small>/couple</small></span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Explore</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="destination-card">
+                <div class="card-image">
+                    <img src="img/kyoto.jpg" alt="Kyoto">
+                    <span class="card-badge bg-accent">Cultural</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="location"><i class='bx bx-map-pin'></i> Kyoto, Japan</span>
+                        <span class="rating"><i class='bx bxs-star'></i> 4.8</span>
+                    </div>
+                    <h3 class="card-title">Imperial Zen Journey</h3>
+                    <p class="card-desc">Quiet contemplation in ancient temples and vibrant cherry blossoms.</p>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price-label">Starting at</span>
+                            <span class="price-value">$4,200 <small>/couple</small></span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Explore</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-logo footer-logo">
+                    <i class='bx bx-compass'></i>
+                    <span>Odyssey</span>
+                </a>
+                <p class="footer-desc">Redefining luxury travel. Curating extraordinary experiences for the world's most
+                    discerning travelers.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                    <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-col">
+                    <h4 class="footer-heading">Discover</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="experiences.html">Experiences</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-list contact-list">
+                        <li><i class='bx bx-map'></i> 500 5th Ave, New York, NY</li>
+                        <li><i class='bx bx-phone'></i> +1 (800) 555-0199</li>
+                        <li><i class='bx bx-envelope'></i> hello@odyssey.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4 class="footer-heading">Insider Access</h4>
+                <p>Join our exclusive mailing list for private offers and travel inspiration.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Odyssey Premium Travel. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
